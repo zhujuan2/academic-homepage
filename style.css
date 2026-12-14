@@ -32,7 +32,6 @@ main section + section { margin-top: 2.5rem; }
 .papers, .education, .honors { margin: 0; padding: 0; list-style: none; }
 .papers li { padding-block: .85rem; border-bottom: 1px solid var(--line); }
 .papers p { margin: .16rem 0; font-size: .95rem; color: var(--muted); }
-.papers p.contribution { color: var(--ink); margin-top: .6rem; padding-left: .75rem; border-left: 2px solid #9bbcc4; }
 .status { display: inline-block; margin-left: .4em; color: var(--ink); font-weight: 650; }
 .education li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1.2rem; padding-block: .55rem; }
 .honors li { margin-bottom: .35rem; }
